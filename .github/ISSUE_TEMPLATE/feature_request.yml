@@ -1,0 +1,13 @@
+name: 機能の要望
+description: Crux に追加してほしい機能や改善を提案する
+body:
+  - type: markdown
+    attributes:
+      value: Issue は公開されます。個人情報や非公開の動画・画像は投稿しないでください。
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 要望
+      description: どんな場面で、何ができると便利かを教えてください。
+    validations:
+      required: true

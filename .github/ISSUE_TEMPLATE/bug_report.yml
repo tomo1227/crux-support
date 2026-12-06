@@ -1,0 +1,18 @@
+name: 不具合の報告
+description: Crux で発生した不具合を報告する
+body:
+  - type: markdown
+    attributes:
+      value: Issue は公開されます。個人情報や非公開の動画・画像は投稿しないでください。
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 発生したこと
+      description: 操作手順と、期待した結果を教えてください。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 使用環境
+      placeholder: "iPhone の機種、iOS のバージョン、Crux のバージョン"
