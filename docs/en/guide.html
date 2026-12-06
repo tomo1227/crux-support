@@ -1,0 +1,49 @@
+---
+lang: en
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn how to add videos, analyze poses in 2D and 3D, and compare bouldering attempts in Crux.">
+  <title>User Guide | Crux</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+{% include site-header.html current="guide" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Crux User Guide</h1>
+      <p>Tap the book icon in the top right of the library to open the in-app User Guide, which is also available offline.</p>
+    </section>
+
+    <div class="entries">
+      <article class="card">
+        <h2>Add or record a video</h2>
+        <p>Tap “Add Video” at the bottom of the library to import a video from your photo library. To record a video, tap the camera button in the top right. Tap “Save to Library” when you're done to start 3D pose analysis.</p>
+        <p>Tap the folder name in the library to create or switch folders.</p>
+      </article>
+      <article class="card">
+        <h2>Analyze your pose in 2D or 3D</h2>
+        <ol>
+          <li>Open a video. Under “Pose Analysis,” choose “2D” or “3D” and select a pose estimation engine.</li>
+          <li>Tap “Analyze Pose” or “Analyze 3D Pose” at the bottom of the screen.</li>
+          <li>In 2D, the skeleton is drawn over the video. In 3D, the skeleton follows the video's playback position. Drag to rotate it or pinch to zoom.</li>
+        </ol>
+        <p>The default engine, Apple Vision, works offline. MediaPipe requires an internet connection to download its model the first time.</p>
+      </article>
+      <article class="card">
+        <h2>Compare two videos</h2>
+        <p>In the library, tap “Select,” choose two videos, and tap “Compare” at the bottom. To choose videos from different folders, use the “Compare Videos” button in the top right.</p>
+        <ul>
+          <li>In “Video,” play both clips in sync and jump to the same playback position.</li>
+          <li>In “3D Skeleton,” view the two skeletons side by side.</li>
+          <li>In “Overlay,” run 3D analysis on both clips, then compare the skeletons aligned at the hips.</li>
+        </ul>
+        <p>The skeletons are estimates. They don't measure the distance to the wall or how far you actually moved.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

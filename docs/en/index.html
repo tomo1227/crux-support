@@ -1,0 +1,57 @@
+---
+lang: en
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get help using Crux, the iPhone app for reviewing your bouldering technique and moves.">
+  <title>Crux Support</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+{% include site-header.html current="support" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Support Center</p>
+      <h1 id="page-title">Crux Support</h1>
+      <p>Crux is an iPhone app for reviewing your bouldering technique. Overlay a skeleton on a video or compare two attempts side by side. Crux requires iOS 27.0 or later and is available in English and Japanese.</p>
+      <div class="actions">
+        <a class="button primary" href="guide.html">Read the User Guide</a>
+        <a class="button" href="releases.html">Read the Release Notes</a>
+        <a class="button" href="news.html">See the Latest News</a>
+      </div>
+    </section>
+
+    <div class="support-grid">
+      <section class="card" aria-labelledby="guide">
+        <h2 id="guide">User Guide</h2>
+        <p>Record or import videos, analyze poses in 2D or 3D, and compare two attempts with synchronized playback or a 3D skeleton overlay.</p>
+        <p><a href="guide.html">See step-by-step instructions</a></p>
+      </section>
+      <section class="card" aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <p>For questions, bug reports, or feature requests, use the <a href="https://discord.gg/8uPsBvrJse">Crux Discord server</a> or <a href="https://github.com/tomo1227/crux-support/issues/new/choose">GitHub Issues</a>. You need an account with the service to post.</p>
+        <p class="small">When reporting a bug, include your Crux and iOS versions, the steps to reproduce it, and what happened. GitHub Issues are public, so don't post personal information or private videos or images.</p>
+      </section>
+    </div>
+
+    <section class="card faq" aria-labelledby="faq">
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <details>
+        <summary>Where are my videos and analysis results stored?</summary>
+        <p>They are stored on your iPhone. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+      </details>
+      <details>
+        <summary>Why isn't the skeleton showing?</summary>
+        <p>Pose detection can fail if you move out of frame or if the wall or another person blocks part of your body. Try a clip where your whole body is visible.</p>
+      </details>
+      <details>
+        <summary>Do I need an internet connection for pose analysis?</summary>
+        <p>Apple Vision works offline. MediaPipe requires a connection to download its model the first time, but both analyze video on your iPhone. For MediaPipe diagnostics, see the <a href="privacy.html#diagnostics">Privacy Policy</a>.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

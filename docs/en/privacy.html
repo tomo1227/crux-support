@@ -1,0 +1,41 @@
+---
+lang: en
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn how the Crux iPhone app handles videos, pose analysis results, and diagnostic data.">
+  <title>Privacy Policy | Crux</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+{% include site-header.html current="privacy" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">How Crux Handles Data</p>
+      <h1 id="page-title">Privacy Policy</h1>
+      <p>This policy applies to Crux for iPhone.</p>
+    </section>
+
+    <div class="card policy">
+      <h2>Video storage and pose analysis</h2>
+      <p>You don't need an account to use Crux. Videos you record or import and their pose analysis results are stored in the app on your iPhone. Both Apple Vision and MediaPipe analyze video on your device. Crux does not send videos or analysis results off your device.</p>
+      <p>The first time you use MediaPipe, Crux downloads a pose analysis model and saves it on your device. The download request does not include your videos or analysis results.</p>
+
+      <h2 id="diagnostics">MediaPipe diagnostics</h2>
+      <p>When you use MediaPipe, Google's MediaPipe Tasks SDK sends diagnostic data about its performance and usage to Google. Google uses this data to measure SDK performance and usage, troubleshoot, maintain, and improve the SDK. This data is not linked to your identity or used for tracking. Videos, audio, and pose analysis results are not sent. See the <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks Privacy Notice</a> for more information.</p>
+
+      <h2>Recording and importing videos</h2>
+      <p>Recording video in Crux requires camera and microphone permissions. When you import a video from your photo library, Crux saves a copy of the selected video in the app.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>Deleting a video from the Crux library deletes the in-app copy and its pose analysis results. The original in your photo library is not deleted.</p>
+
+      <h2>Contact</h2>
+      <p>If you have questions about this policy, use the <a href="./#contact">Crux Support contact options</a>. GitHub Issues are public, and Discord posts are visible to members who can access the channel. Don't post personal information or private videos or images. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> and <a href="https://discord.com/privacy">Discord Privacy Policy</a> for how those services handle data.</p>
+    </div>
+  </main>
+</body>
+</html>

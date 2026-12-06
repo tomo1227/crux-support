@@ -1,4 +1,19 @@
+  {% assign language_target = "" %}
+  {% unless include.current == "support" %}
+    {% assign language_target = include.current | append: ".html" %}
+  {% endunless %}
   <header class="site-header">
+    {% if page.lang == "en" %}
+    <nav aria-label="Site navigation">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Crux</a>
+      <a href="./"{% if include.current == "support" %} aria-current="page"{% endif %}>Support</a>
+      <a href="guide.html"{% if include.current == "guide" %} aria-current="page"{% endif %}>User Guide</a>
+      <a href="news.html"{% if include.current == "news" %} aria-current="page"{% endif %}>News</a>
+      <a href="releases.html"{% if include.current == "releases" %} aria-current="page"{% endif %}>Release Notes</a>
+      <a href="privacy.html"{% if include.current == "privacy" %} aria-current="page"{% endif %}>Privacy Policy</a>
+      <a href="../{{ language_target }}" hreflang="ja" lang="ja">日本語</a>
+    </nav>
+    {% else %}
     <nav aria-label="サイト内ナビゲーション">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Crux</a>
       <a href="./"{% if include.current == "support" %} aria-current="page"{% endif %}>サポート</a>
@@ -6,5 +21,7 @@
       <a href="news.html"{% if include.current == "news" %} aria-current="page"{% endif %}>お知らせ</a>
       <a href="releases.html"{% if include.current == "releases" %} aria-current="page"{% endif %}>リリースノート</a>
       <a href="privacy.html"{% if include.current == "privacy" %} aria-current="page"{% endif %}>プライバシーポリシー</a>
+      <a href="en/{{ language_target }}" hreflang="en" lang="en">English</a>
     </nav>
+    {% endif %}
   </header>
