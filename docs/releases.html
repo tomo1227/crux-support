@@ -1,0 +1,35 @@
+---
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ボルダリングのフォームやムーブを振り返るアプリ Crux のバージョンごとの変更点。">
+  <title>リリースノート | Crux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+{% include site-header.html current="releases" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">リリースノート</h1>
+      <p>Crux のバージョンごとの変更点をまとめています。</p>
+    </section>
+    <div class="entries">
+      <article class="card">
+        <p class="badge version">初版</p>
+        <h2 id="version-1-0-0">v1.0.0</h2>
+        <ul class="feature-list">
+          <li><strong>2D・3D姿勢解析</strong>動画に2D骨格を重ねたり、3D骨格を回転・拡大したりしてフォームを確認できます。</li>
+          <li><strong>2本の動画を比較</strong>動画を同期再生し、3D骨格を腰の位置でそろえて重ねられます。</li>
+          <li><strong>撮影・取り込み・整理</strong>アプリ内で撮影するか、写真ライブラリから動画を取り込み、フォルダで整理できます。</li>
+          <li><strong>端末内で解析</strong>Apple Vision または MediaPipe を選べます。MediaPipe は初回のモデル取得時にインターネット接続が必要です。</li>
+        </ul>
+        <p>iOS 27.0 以降の iPhone に対応しています。アプリの表示言語は日本語と英語です。</p>
+        <p><a href="https://github.com/tomo1227/crux/releases/tag/v1.0.0">GitHub のリリースを見る</a></p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

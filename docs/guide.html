@@ -1,0 +1,48 @@
+---
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Crux で動画を追加し、2D・3D姿勢解析や動画比較を行う手順。">
+  <title>使い方 | Crux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+{% include site-header.html current="guide" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Crux の使い方</h1>
+      <p>ライブラリ右上の本のアイコン「使い方」から、オフラインでも読めるアプリ内マニュアルを開けます。</p>
+    </section>
+
+    <div class="entries">
+      <article class="card">
+        <h2>動画を追加・撮影する</h2>
+        <p>ライブラリ下部の「動画を追加」から、写真ライブラリの動画を取り込めます。右上のカメラボタンで撮影した場合は、「ライブラリへ保存」を押すと3D姿勢解析が始まります。</p>
+        <p>ライブラリのフォルダ名を押すと、フォルダを作成・切り替えできます。</p>
+      </article>
+      <article class="card">
+        <h2>2D・3Dで姿勢を確認する</h2>
+        <ol>
+          <li>動画を開き、「姿勢解析」で「2D」または「3D」と姿勢推定エンジンを選びます。</li>
+          <li>画面下の「姿勢を解析」または「3D姿勢を解析」を押します。</li>
+          <li>2Dでは動画に重なった骨格を、3Dでは再生位置に同期する骨格を確認できます。3D骨格はドラッグで回転、ピンチで拡大・縮小できます。</li>
+        </ol>
+        <p>初期設定の Apple Vision はオフラインで使えます。MediaPipe の初回利用時は、モデルの取得にインターネット接続が必要です。</p>
+      </article>
+      <article class="card">
+        <h2>2本の動画を比較する</h2>
+        <p>ライブラリで「選択」を押して動画を2本選び、画面下の「比較」を押します。別々のフォルダから選ぶ場合は、右上の「動画を比較」ボタンを使います。</p>
+        <ul>
+          <li>「動画」では、2本を同期して再生し、同じ再生位置へ移動できます。</li>
+          <li>「3D骨格」では、2本の骨格を並べて表示できます。</li>
+          <li>「重ね合わせ」では、両方を3D解析してから、腰の位置をそろえて骨格を見比べられます。</li>
+        </ul>
+        <p>骨格表示は推定結果で、壁との距離や実際の移動距離を測定するものではありません。</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

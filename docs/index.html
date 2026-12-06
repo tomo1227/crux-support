@@ -1,0 +1,56 @@
+---
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ボルダリングの動画でフォームやムーブを振り返る iPhone アプリ Crux の使い方やお問い合わせ先をご案内します。">
+  <title>Crux サポート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+{% include site-header.html current="support" %}
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">サポートセンター</p>
+      <h1 id="page-title">Crux サポート</h1>
+      <p>ボルダリングの動画に骨格を重ねたり、2本のトライを並べたりしてフォームやムーブを振り返る iPhone アプリです。iOS 27.0 以降で、日本語・英語に対応しています。</p>
+      <div class="actions">
+        <a class="button primary" href="guide.html">使い方を見る</a>
+        <a class="button" href="releases.html">リリースノートを見る</a>
+        <a class="button" href="news.html">お知らせを見る</a>
+      </div>
+    </section>
+
+    <div class="support-grid">
+      <section class="card" aria-labelledby="guide">
+        <h2 id="guide">使い方</h2>
+        <p>動画を撮影または取り込み、2D・3Dで姿勢を解析できます。2本の動画を同期再生したり、3D骨格を重ねて比較したりできます。</p>
+        <p><a href="guide.html">詳しい操作手順を見る</a></p>
+      </section>
+      <section class="card" aria-labelledby="contact">
+        <h2 id="contact">お問い合わせ</h2>
+        <p>使い方に関する質問、不具合の報告、機能のご要望は、<a href="https://discord.gg/8uPsBvrJse">Crux の Discord サーバー</a>または<a href="https://github.com/tomo1227/crux-support/issues/new/choose">GitHub Issues</a>からお寄せください。投稿には、それぞれのサービスのアカウントが必要です。</p>
+        <p class="small">不具合を報告する際は、Crux と iOS のバージョン、操作手順、起きたことをお知らせください。GitHub Issues は公開されるため、個人情報や非公開の動画・画像は投稿しないでください。</p>
+      </section>
+    </div>
+
+    <section class="card faq" aria-labelledby="faq">
+      <h2 id="faq">よくある質問</h2>
+      <details>
+        <summary>動画と解析結果はどこに保存されますか？</summary>
+        <p>動画と解析結果は iPhone 内に保存されます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+      </details>
+      <details>
+        <summary>骨格が表示されないときは？</summary>
+        <p>体が画面外に出たり、壁や他の人に隠れたりすると検出できないことがあります。体全体が見える動画で試してください。</p>
+      </details>
+      <details>
+        <summary>姿勢解析にインターネット接続は必要ですか？</summary>
+        <p>Apple Vision はオフラインで利用できます。MediaPipe は初回のモデル取得にのみインターネット接続が必要です。動画の解析はどちらも端末内で行います。</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
